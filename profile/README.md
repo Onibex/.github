@@ -24,11 +24,21 @@ OneConnect is composed of three integrated components:
 
 - **Onibex Marketplace:** 150+ pre-packaged SAP Data Products, ready to deploy.
 - **Connector for SAP:** SAP Data Modeler (low-code / no-code tool) + Smart Gateway (Kubernetes-based streaming engine powered by Apache Kafka and Confluent Schema Registry).
-- **Premium Connectors:** Gold-Verified connectors for Databricks, Snowflake, ClickHouse, and many more destinies!.
+- **Premium Connectors:** Gold-Verified connectors for Databricks, Snowflake, ClickHouse, and many more destinations!
 
 **Key capabilities:** real-time replication, automatic schema evolution, INSERT/UPDATE/DELETE support, idempotent writes, and cloud-agnostic deployment across AWS, Azure, GCP, and SAP BTP.
 
 📖 [Explore the OneConnect documentation](https://github.com/Onibex/oneconnect-docs)
+
+#### Smart Gateway source code
+
+The Smart Gateway source code is public on GitHub, with one repository per component:
+
+- **Deployment:** [oneconnect-deployment](https://github.com/Onibex/oneconnect-deployment) (Helm charts for AWS, Azure and Google Cloud, plus Terraform for AWS).
+- **Platform services:** [api-gateway](https://github.com/Onibex/oneconnect-smartgateway-api-gateway), [auth](https://github.com/Onibex/oneconnect-smartgateway-auth), [builder](https://github.com/Onibex/oneconnect-smartgateway-builder), [frontend](https://github.com/Onibex/oneconnect-smartgateway-frontend), [cwc-back](https://github.com/Onibex/oneconnect-smartgateway-cwc-back), [email](https://github.com/Onibex/oneconnect-smartgateway-email), [logs](https://github.com/Onibex/oneconnect-smartgateway-logs), [metrics](https://github.com/Onibex/oneconnect-smartgateway-metrics) and [database](https://github.com/Onibex/oneconnect-smartgateway-database).
+- **Workspace components:** [kafka-producer](https://github.com/Onibex/oneconnect-smartgateway-kafka-producer), [kafka-consumer](https://github.com/Onibex/oneconnect-smartgateway-kafka-consumer), [kafka-connect](https://github.com/Onibex/oneconnect-smartgateway-kafka-connect), [asksap](https://github.com/Onibex/oneconnect-smartgateway-asksap) and [sap-otel-bridge](https://github.com/Onibex/oneconnect-smartgateway-sap-otel-bridge).
+
+💻 [See what each Smart Gateway repository does](https://github.com/Onibex/oneconnect-docs#smart-gateway-source-code)
 
 ---
 
